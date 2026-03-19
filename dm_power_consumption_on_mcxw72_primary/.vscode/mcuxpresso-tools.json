@@ -1,0 +1,18 @@
+{
+  "version": "",
+  "toolchainPath": "",
+  "linkedProjects": [
+    "dm_power_consumption_on_mcxw72_secondary"
+  ],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "cmake-freestanding",
+  "projectName": "dm_power_consumption_on_mcxw72_primary",
+  "sdk": {
+    "path": "",
+    "version": "",
+    "boardId": "frdmmcxw72",
+    "deviceId": "MCXW727CxxxA",
+    "coreId": "cm33_core0"
+  }
+}

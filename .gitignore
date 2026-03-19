@@ -1,0 +1,41 @@
+
+#Ignore thumbnails created by Windows
+Thumbs.db
+#Ignore files built by Visual Studio
+*.obj
+*.exe
+*.pdb
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.bat
+*.sh
+*.jlink
+*.launch
+mcux_include.json
+[Bb]in
+[Dd]ebug*/
+*.lib
+*.sbr
+!dm_power_consumption_on_mcxw72_primary/components/debug_console_lite
+!dm_power_consumption_on_mcxw72_primary/components/debug_console_lite/**
+!dm_power_consumption_on_mcxw72_secondary/components/debug_console_lite
+!dm_power_consumption_on_mcxw72_secondary/components/debug_console_lite/**
+obj/
+[Rr]elease*/
+_ReSharper*/
+[Tt]est[Rr]esult*
+.vs/
+#Nuget packages folder
+packages/

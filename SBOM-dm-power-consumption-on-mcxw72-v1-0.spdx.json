@@ -1,0 +1,131 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-05-14T18:48:15Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "name": "dm-power-consumption-on-mcxw72",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+      "name": "dm-power-consumption-on-mcxw72",
+      "versionInfo": "1.0",
+      "licenseConcluded": "(BSD-3-Clause)",
+      "licenseDeclared": "(BSD-3-Clause)",
+      "downloadLocation": "https://github.com/nxp-appcodehub/dm-power-consumption-on-mcxw72",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---3bb63d5c-36a2-4f35-bb49-6e83cc19917d",
+      "name": "CMSIS",
+      "versionInfo": "6.1.0",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "(BSD-3-Clause AND Zlib)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: CMSIS",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---c0462ace-1e31-401e-a07a-cf435d70154e",
+      "name": "eembc/coremark",
+      "versionInfo": "v1.01",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "homepage": "https://www.eembc.org/coremark/",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: eembc/coremark",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---d4289f02-3e4b-4538-923e-cdf7242b92a6",
+      "name": "FreeRTOS Real Time Kernel",
+      "versionInfo": "V11.0.1",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "homepage": "https://sourceforge.net/projects/freertos",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: freertos",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "259bbcd4-456e-40c6-b194-725aa0a04b27",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:amazon:aws-freertos-kernel:11.0.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:amazon:freertos:11.0.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:o:amazon:freertos:11.0.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/freertos/freertos-kernel@V11.0.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---5f7d1554-d815-482d-8943-957dd73c8a82",
+      "name": "nxp-mcuxpresso/mcux-sdk",
+      "versionInfo": "MCUX_2.16.000",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: nxp-mcuxpresso/mcux-sdk",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---3bb63d5c-36a2-4f35-bb49-6e83cc19917d"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---5f7d1554-d815-482d-8943-957dd73c8a82"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---c0462ace-1e31-401e-a07a-cf435d70154e"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-9e39b427-2689-4afa-a0d5-8cdbc70d7e58---d4289f02-3e4b-4538-923e-cdf7242b92a6"
+    }
+  ]
+}
